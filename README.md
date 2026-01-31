@@ -52,3 +52,13 @@ L'ensemble est **100% automatisé** et reproductible.
                                         +-----------------+  
 
                 Monitoring : 192.168.56.15 (Prometheus + Grafana)
+
+0. Prérequis: Avoir installer vagrant et virtual box
+
+1. Cloner le projet depuis GitHub: 
+	DEPOT GIT:https://github.com/abdoul01dev/tp-vagrant-multimachine
+2. Se placer dans le meme dossier que Vagrantfile
+3. Exécuter la commande:
+	vagrant up
+4. Attendre que les machines virtuelles soient crées et configurer automatiquement
+5. Voir le rapport pour les différents tests effectués.
